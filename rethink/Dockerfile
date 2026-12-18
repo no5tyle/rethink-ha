@@ -18,7 +18,7 @@ RUN git init . \
     && npm prune --omit=dev
 
 # Production stage
-FROM ${BUILD_FROM} AS runtime
+FROM alpine:3.24 AS runtime
 WORKDIR /app
 
 RUN apk upgrade --no-cache \
@@ -34,4 +34,5 @@ COPY --from=build /app/config.jsonc /app/config.json
 RUN mkdir -p /app/data
 
 EXPOSE 443 8883 1884 46030 47878 44401
+ENTRYPOINT []
 CMD ["sh", "-c", "if [ -n \"$RETHINK_HASSIO_OPTIONS\" ]; then exec node dist/rethink-cloud.js; fi; [ -f /app/data/config.json ] || cp /app/config.json /app/data/config.json; exec node dist/rethink-cloud.js /app/data/config.json"]
