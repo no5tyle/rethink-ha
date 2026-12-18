@@ -1,16 +1,15 @@
 # Add-on identity
-name: Rethink
-version: '0.1.6'
+name: Rethink (WXL-1014W fork)
+version: '0.1.7-wxl1014w.1'
 slug: rethink
-description: Cloud-free support for LG ThinQ appliances.
-url: https://github.com/anszom/rethink
+description: Cloud-free support for LG ThinQ appliances (with LG WXL-1014W / F0L9DYP_EAP driver).
+url: https://github.com/no5tyle/rethink
 arch:
     - aarch64
     - amd64
     - armv7
 
-# Container image & init
-image: ghcr.io/anszom/rethink
+# Container init (built locally from Dockerfile -> no5tyle/rethink)
 init: true
 
 # Selects add-on mode in rethink-cloud - it configures itself from the Supervisor
