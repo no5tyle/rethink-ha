@@ -1,6 +1,6 @@
 # Add-on identity
 name: Rethink (WXL-1014W fork)
-version: '0.1.7-wxl1014w.3'
+version: '0.1.7-wxl1014w.4'
 slug: rethink
 description: Cloud-free support for LG ThinQ appliances (with LG WXL-1014W / F0L9DYP_EAP driver).
 url: https://github.com/no5tyle/rethink

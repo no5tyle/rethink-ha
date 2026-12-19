@@ -7,7 +7,7 @@ WORKDIR /app
 RUN apk add --no-cache git nodejs npm
 
 ARG RETHINK_REPO=https://github.com/no5tyle/rethink.git
-ARG RETHINK_REF=8b4522dbf533242634274643692446c0de7bed38
+ARG RETHINK_REF=64ced9497ac4832f90ac76687ed49c947eeae69f
 
 RUN git init . \
     && git remote add origin "${RETHINK_REPO}" \
